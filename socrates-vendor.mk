@@ -11,7 +11,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/CFR_para_UW_V01_HDR.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/CFR_para_UW_V01_HDR.bin \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/CFR_para_UW_V01_SN.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/CFR_para_UW_V01_SN.bin \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/GpuKernelRepo.pb:$(TARGET_COPY_OUT_ODM)/etc/camera/GpuKernelRepo.pb \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/MobNetv2TF_0.35_iter200000_zoom2.5x_h1500w2000.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/MobNetv2TF_0.35_iter200000_zoom2.5x_h1500w2000.dlc \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/altekldc_packdata_0x01.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/altekldc_packdata_0x01.bin \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/altekldc_segmodel.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/altekldc_segmodel.bin \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/altekldc_tuningdata.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/altekldc_tuningdata.bin \
@@ -19,18 +18,11 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/anc_1080p.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/anc_1080p.bin \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/anc_4k.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/anc_4k.bin \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/arcsat_2sat.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/arcsat_2sat.bin \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/arcsoft_dynamicEV_config.ini:$(TARGET_COPY_OUT_ODM)/etc/camera/arcsoft_dynamicEV_config.ini \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/beauty_config_cn.json:$(TARGET_COPY_OUT_ODM)/etc/camera/beauty_config_cn.json \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/beauty_config_gl.json:$(TARGET_COPY_OUT_ODM)/etc/camera/beauty_config_gl.json \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/beauty_style_nude.cng:$(TARGET_COPY_OUT_ODM)/etc/camera/beauty_style_nude.cng \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/bokehParams.json:$(TARGET_COPY_OUT_ODM)/etc/camera/bokehParams.json \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/cameradfx_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/cameradfx_config.json \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/cameraopt_reclaim.json:$(TARGET_COPY_OUT_ODM)/etc/camera/cameraopt_reclaim.json \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/camxoverridesettings.txt:$(TARGET_COPY_OUT_ODM)/etc/camera/camxoverridesettings.txt \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/com.xiaomi.dcal.wu.data:$(TARGET_COPY_OUT_ODM)/etc/camera/com.xiaomi.dcal.wu.data \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/com.xiaomi.dcal.wu.golden:$(TARGET_COPY_OUT_ODM)/etc/camera/com.xiaomi.dcal.wu.golden \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/denoise_qat.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/denoise_qat.dlc \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/dualcam_bokeh_params_pro_front.json:$(TARGET_COPY_OUT_ODM)/etc/camera/dualcam_bokeh_params_pro_front.json \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/eisoverridesettings.txt:$(TARGET_COPY_OUT_ODM)/etc/camera/eisoverridesettings.txt \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/enhance_motiontuning.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/enhance_motiontuning.xml \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/facefocus_models/detlmk.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/facefocus_models/detlmk.dlc \
@@ -40,40 +32,14 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/facefocus_models/facedet_full.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/facefocus_models/facedet_full.dlc \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/facefocus_models/facedet_part.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/facefocus_models/facedet_part.dlc \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/facefocus_models/facevalid.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/facefocus_models/facevalid.dlc \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/hdrcheckerextendparamsettings.yml:$(TARGET_COPY_OUT_ODM)/etc/camera/hdrcheckerextendparamsettings.yml \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/hdrcheckerparamsettings.yml:$(TARGET_COPY_OUT_ODM)/etc/camera/hdrcheckerparamsettings.yml \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/his_gme_wide.yaml:$(TARGET_COPY_OUT_ODM)/etc/camera/his_gme_wide.yaml \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/his_preview_wide.yaml:$(TARGET_COPY_OUT_ODM)/etc/camera/his_preview_wide.yaml \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/his_video_wide.yaml:$(TARGET_COPY_OUT_ODM)/etc/camera/his_video_wide.yaml \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/mage_yuv_hdr_opencl.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/mage_yuv_hdr_opencl.bin \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/mi_tuning/default.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/mi_tuning/default.bin \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/mi_tuning/socrates_semco_imx800_wide.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/mi_tuning/socrates_semco_imx800_wide.bin \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/miai_hdr_config.yaml:$(TARGET_COPY_OUT_ODM)/etc/camera/miai_hdr_config.yaml \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/miai_psn_config.yaml:$(TARGET_COPY_OUT_ODM)/etc/camera/miai_psn_config.yaml \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/mihal_overlap/overlap_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/mihal_overlap/overlap_config.json \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/mihal_overlap/proj_overlap_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/mihal_overlap/proj_overlap_config.json \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/misoverridesettings.txt:$(TARGET_COPY_OUT_ODM)/etc/camera/misoverridesettings.txt \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/model_ai_dxo.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/model_ai_dxo.dlc \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/model_aiie_cap.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/model_aiie_cap.dlc \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/model_back.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/model_back.dlc \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/model_front.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/model_front.dlc \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/model_front_mibokeh_video.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/model_front_mibokeh_video.dlc \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/model_glass.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/model_glass.dlc \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/model_indoor.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/model_indoor.dlc \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/motiontuning.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/motiontuning.xml \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/night_motiontuning.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/night_motiontuning.xml \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/ocr_aio:$(TARGET_COPY_OUT_ODM)/etc/camera/ocr_aio \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/portrait_segmentation_qat.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/portrait_segmentation_qat.dlc \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/portraitrepaire_front_class.json:$(TARGET_COPY_OUT_ODM)/etc/camera/portraitrepaire_front_class.json \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/portraitrepaire_front_live.json:$(TARGET_COPY_OUT_ODM)/etc/camera/portraitrepaire_front_live.json \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/portraitrepaire_rear_class.json:$(TARGET_COPY_OUT_ODM)/etc/camera/portraitrepaire_rear_class.json \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/portraitrepaire_rear_live.json:$(TARGET_COPY_OUT_ODM)/etc/camera/portraitrepaire_rear_live.json \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/preview_bokeh_params_mono.json:$(TARGET_COPY_OUT_ODM)/etc/camera/preview_bokeh_params_mono.json \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/sceneDetection.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/sceneDetection.xml \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/sky_segmentation_qat.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/sky_segmentation_qat.dlc \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/snsc_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/snsc_params.json \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/svq_cache:$(TARGET_COPY_OUT_ODM)/etc/camera/svq_cache \
-    vendor/xiaomi/socrates/proprietary/odm/etc/camera/vidhance_calibration:$(TARGET_COPY_OUT_ODM)/etc/camera/vidhance_calibration \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/xiaomi/EcoCloudInfo.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/EcoCloudInfo.json \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/xiaomi/dualbokehjpegsnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/dualbokehjpegsnapshot.json \
     vendor/xiaomi/socrates/proprietary/odm/etc/camera/xiaomi/dualbokehsnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/dualbokehsnapshot.json \
@@ -249,9 +215,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/socrates/proprietary/odm/firmware/goodix_normalize_1.csv:$(TARGET_COPY_OUT_ODM)/firmware/goodix_normalize_1.csv \
     vendor/xiaomi/socrates/proprietary/odm/firmware/goodix_test_limits_1_255.csv:$(TARGET_COPY_OUT_ODM)/firmware/goodix_test_limits_1_255.csv \
     vendor/xiaomi/socrates/proprietary/odm/firmware/goodix_test_limits_255.csv:$(TARGET_COPY_OUT_ODM)/firmware/goodix_test_limits_255.csv \
-    vendor/xiaomi/socrates/proprietary/odm/lib64/camera/com.qti.sensormodule.qti_tpg0.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.qti_tpg0.bin \
-    vendor/xiaomi/socrates/proprietary/odm/lib64/camera/com.qti.sensormodule.qti_tpg1.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.qti_tpg1.bin \
-    vendor/xiaomi/socrates/proprietary/odm/lib64/camera/com.qti.sensormodule.qti_tpg2.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.qti_tpg2.bin \
     vendor/xiaomi/socrates/proprietary/odm/lib64/camera/com.qti.sensormodule.socrates_ofilm_ov08d10_ultra.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.socrates_ofilm_ov08d10_ultra.bin \
     vendor/xiaomi/socrates/proprietary/odm/lib64/camera/com.qti.sensormodule.socrates_ofilm_ov16a1q_front.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.socrates_ofilm_ov16a1q_front.bin \
     vendor/xiaomi/socrates/proprietary/odm/lib64/camera/com.qti.sensormodule.socrates_semco_imx800_wide.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.socrates_semco_imx800_wide.bin \
@@ -261,7 +224,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/socrates/proprietary/odm/lib64/camera/com.qti.tuned.socrates_ofilm_ov16a1q_front.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.socrates_ofilm_ov16a1q_front.bin \
     vendor/xiaomi/socrates/proprietary/odm/lib64/camera/com.qti.tuned.socrates_semco_imx800_wide.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.socrates_semco_imx800_wide.bin \
     vendor/xiaomi/socrates/proprietary/odm/lib64/camera/com.qti.tuned.socrates_sunny_ov02b10_macro.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.socrates_sunny_ov02b10_macro.bin \
-    vendor/xiaomi/socrates/proprietary/odm/lib64/camera/com.qti.tuned.tpg.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.tpg.bin \
     vendor/xiaomi/socrates/proprietary/odm/lib64/camera/fdconfigpreview.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigpreview.bin \
     vendor/xiaomi/socrates/proprietary/odm/lib64/camera/fdconfigpreviewlite.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigpreviewlite.bin \
     vendor/xiaomi/socrates/proprietary/odm/lib64/camera/fdconfigvideo.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigvideo.bin \
@@ -272,12 +234,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/socrates/proprietary/vendor/etc/df_default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/df_default.xml \
     vendor/xiaomi/socrates/proprietary/vendor/etc/display/3dlut-pt-onnx-ptq-htp-fp16.dlc:$(TARGET_COPY_OUT_VENDOR)/etc/display/3dlut-pt-onnx-ptq-htp-fp16.dlc \
     vendor/xiaomi/socrates/proprietary/vendor/etc/displayconfig/display_layout_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_layout_configuration.xml \
-    vendor/xiaomi/socrates/proprietary/vendor/etc/qvr/cfg/519/0/65536/mtpkailua.txt:$(TARGET_COPY_OUT_VENDOR)/etc/qvr/cfg/519/0/65536/mtpkailua.txt \
-    vendor/xiaomi/socrates/proprietary/vendor/etc/qvr/cfg/519/0/65536/mtpkailua_6dof_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/qvr/cfg/519/0/65536/mtpkailua_6dof_config.xml \
-    vendor/xiaomi/socrates/proprietary/vendor/etc/qvr/cfg/519/0/65536/mtpkailua_qvr_3dof_tracker_config.txt:$(TARGET_COPY_OUT_VENDOR)/etc/qvr/cfg/519/0/65536/mtpkailua_qvr_3dof_tracker_config.txt \
-    vendor/xiaomi/socrates/proprietary/vendor/etc/qvr/qvr_hid_device_list.txt:$(TARGET_COPY_OUT_VENDOR)/etc/qvr/qvr_hid_device_list.txt \
-    vendor/xiaomi/socrates/proprietary/vendor/etc/qvr/qvr_usb_device_list.txt:$(TARGET_COPY_OUT_VENDOR)/etc/qvr/qvr_usb_device_list.txt \
-    vendor/xiaomi/socrates/proprietary/vendor/etc/qvr/qvrservice_config.txt:$(TARGET_COPY_OUT_VENDOR)/etc/qvr/qvrservice_config.txt \
     vendor/xiaomi/socrates/proprietary/vendor/etc/sensors/config/chre_dynamic_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/chre_dynamic_sensors.json \
     vendor/xiaomi/socrates/proprietary/vendor/etc/sensors/sns_reg_config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/sns_reg_config \
     vendor/xiaomi/socrates/proprietary/vendor/etc/snapdragon_color_libs_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/snapdragon_color_libs_config.xml \
@@ -302,32 +258,18 @@ PRODUCT_PACKAGES += \
     libQnnHtpV73CalculatorStub \
     libQnnSaver \
     libSNPE \
-    libSNPESample \
-    libScenescape \
     libSnpeDspV65Stub \
     libSnpeDspV66Stub \
     libSnpeHta \
     libSnpeHtpPrepare \
-    libSnpeHtpV68Stub \
-    libSnpeHtpV69Stub \
     libSnpeHtpV73Stub \
-    libStereoRectifyWrapper \
     libbitmlenginev2 \
     libcalculator \
     libcalculator_htp \
     libcamxexternalformatutils \
     libos \
-    libqvr_cam_cdsp_driver_stub \
-    libqvr_cdsp_driver_stub \
-    libqvrcamera_client.qti \
-    libqvrcameraplayback \
-    libqvrservice_client.qti \
-    libqvrservice_ov7251_hvx_tuning \
-    libqvrservice_ov9282_hvx_tuning \
-    libqvrservice_v4l_ov7251_hvx_tuning \
     libsynx \
     libthreadutils \
-    vendor.qti.hardware.qxr-V1-ndk \
     vendor.xiaomi.hardware.bgservice@1.0 \
     vendor_lib_rfsa_adsp_capi_cirrus_sp_so \
     vendor_lib_rfsa_adsp_chre_qsh_shim_so \
@@ -362,11 +304,8 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libhdr_skel_so \
     vendor_lib_rfsa_adsp_libmctfengine_skel_so \
     vendor_lib_rfsa_adsp_libmialgo_basic_cdsp_skel_so \
-    vendor_lib_rfsa_adsp_libmialgo_ldc_cdsp_skel_so \
     vendor_lib_rfsa_adsp_libmialgo_mc_bokeh_cdsp_skel_so \
-    vendor_lib_rfsa_adsp_libmialgo_rawhdr_cdsp_skel_so \
     vendor_lib_rfsa_adsp_libmialgo_rfs_cdsp_skel_so \
-    vendor_lib_rfsa_adsp_libmialgo_slow_motion_cdsp_skel_so \
     vendor_lib_rfsa_adsp_libmobilenet_dsp_frc_so \
     vendor_lib_rfsa_adsp_libmobilenet_dsp_frc_networks_so \
     vendor_lib_rfsa_adsp_libqvr_3dof_tracker_skel_so \
@@ -394,18 +333,13 @@ PRODUCT_PACKAGES += \
     com.bots.node.vendortagwrite \
     com.mi.node.aiasd \
     com.mi.node.dlengine \
-    com.mi.node.eisv2 \
     com.mi.node.facealign \
     com.mi.node.frontbokeh \
-    com.mi.node.hdr \
-    com.mi.node.mawcommon \
-    com.mi.node.mawsaliency \
     com.mi.node.mimovie \
     com.mi.node.realtimebokeh \
     com.mi.node.rearvideo \
     com.mi.node.skinbeautifier \
     com.mi.node.tsskinbeautifier \
-    com.mi.node.videobokeh \
     com.mi.node.videofilter \
     com.mi.node.videonight \
     com.qti.eisv2 \
@@ -482,26 +416,6 @@ PRODUCT_PACKAGES += \
     libstats.afalgo \
     libstats.pdlib \
     libchxlogicalcameratable \
-    com.xiaomi.plugin.anchor \
-    com.xiaomi.plugin.arcsofthdr \
-    com.xiaomi.plugin.arcsoftsll \
-    com.xiaomi.plugin.capbokeh \
-    com.xiaomi.plugin.capdepth \
-    com.xiaomi.plugin.caphdr \
-    com.xiaomi.plugin.depurple \
-    com.xiaomi.plugin.frontbokeh \
-    com.xiaomi.plugin.gpu \
-    com.xiaomi.plugin.hdr \
-    com.xiaomi.plugin.ldc \
-    com.xiaomi.plugin.memcpy \
-    com.xiaomi.plugin.miaideblur \
-    com.xiaomi.plugin.miaiie \
-    com.xiaomi.plugin.miaiportraitsupernight \
-    com.xiaomi.plugin.mialgosnsc \
-    com.xiaomi.plugin.offlinepostproc \
-    com.xiaomi.plugin.portraitrepair \
-    com.xiaomi.plugin.skinbeautifier \
-    com.xiaomi.plugin.sr \
     camx.device-impl \
     camx.provider-impl \
     com.qti.camx.chiiqutils \
@@ -559,12 +473,9 @@ PRODUCT_PACKAGES += \
     libMiPhotoFilter \
     libTrueSight \
     libXMFaceFocus \
-    libaachaptics \
     libaidenoiser \
-    libaidenoiserv2 \
     libalAILDC \
     libalAI_Seg \
-    libalCFR \
     libalLDC \
     libalNN \
     libalNN_engine \
@@ -575,19 +486,9 @@ PRODUCT_PACKAGES += \
     libarc_translate \
     libarccali_data \
     libarcsoft_beautyshot \
-    libarcsoft_bokeh_high_dynamic_range \
-    libarcsoft_dualcam_refocus_image \
-    libarcsoft_dualcam_refocus_post \
     libarcsoft_dualcam_refocus_video \
     libarcsoft_hdr_detection \
-    libarcsoft_high_dynamic_range \
-    libarcsoft_low_light_hdr \
-    libarcsoft_mf_superresolution \
-    libarcsoft_qnnhtp \
     libarcsoft_super_night_detection \
-    libarcsoft_super_night_raw \
-    libarcsoft_zoom_high_dynamic_range \
-    libbeauty_face_interface \
     libbitmlengine \
     libcamera_scene \
     libcamerapostproc \
@@ -606,7 +507,6 @@ PRODUCT_PACKAGES += \
     libcamxswprocessalgo \
     libcamxtintlessalgo \
     libceres \
-    libceresNM \
     libchifeature2 \
     libchilog \
     libcom.qti.chinodeutils \
@@ -615,7 +515,6 @@ PRODUCT_PACKAGES += \
     libcom.xiaomi.debug \
     libcom.xiaomi.eventcallback \
     libcom.xiaomi.grallocutils \
-    libcom.xiaomi.mawutils \
     libcom.xiaomi.mawutilsold \
     libcom.xiaomi.metadatautils \
     libcom.xiaomi.pluginutils \
@@ -640,22 +539,14 @@ PRODUCT_PACKAGES += \
     libmiSensorCtrl \
     libmiStereoFactoryRemapBasicLib \
     libmiStereoFactoryRemapLib \
-    libmiai_deblur \
-    libmiai_portraitsupernight \
     libmialgo_ai_vision \
     libmialgo_aio_seg \
-    libmialgo_globalsaliency \
-    libmialgo_ie_capture \
     libmialgo_rfs \
     libmialgo_sd \
-    libmialgo_snsc \
     libmialgo_utils \
     libmialgo_video_colourkeeping \
     libmialgo_video_seg_depth \
     libmialgoengine \
-    libmibokeh_845_video \
-    libmiocr \
-    libmiphone_capture_bokeh_front \
     libmiphone_preview_bokeh_mono \
     libmis_plugin_dummy \
     libmis_plugin_gme \
@@ -681,13 +572,10 @@ PRODUCT_PACKAGES += \
     libopencv \
     libopencv3a \
     libopestriping \
-    libportrait_repair_qnn \
     libqll \
-    libqll10 \
     libqllengine \
     libqsegnet \
     libqshcamera \
-    librhytheyecare \
     libsensor_cal@2.0 \
     libsfeShiftExtrapolation \
     libswregistrationalgo \
@@ -703,13 +591,7 @@ PRODUCT_PACKAGES += \
     libvidhance_stabilizer \
     libvidhance_super_stabilization \
     libwrapper_dlengine \
-    libxmi_hdr_checker \
-    libxmi_high_dynamic_range \
-    libxmi_slow_motion_mein \
-    libxmi_slow_motion_triger \
     vendor.qti.hardware.camera.aon-service-impl \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
     vendor.xiaomi.hardware.bgservice@1.0-impl \
-    odm_lib_rfsa_adsp_libarcsoft_beauty_hvx_skel_so \
-    odm_lib_rfsa_adsp_libmialgo_night_align_cdsp_skel_so \
     vendor.qti.camera.provider-service_64
